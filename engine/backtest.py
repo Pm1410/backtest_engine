@@ -10,7 +10,7 @@ from strategies.RSI_strategy import RSI_Strategy
 from strategies.Bollinger_strategy import BollingerBands_Strategy
 from reports.metrics import Reporting
 
-from reports.metrics import Reporting
+
 
 
 class Backtest():

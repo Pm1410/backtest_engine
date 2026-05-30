@@ -10,6 +10,7 @@ def fetch_data(symbol="BTC-USD",start="2020-01-01",end="2026-03-01"):
         )
     except KeyError as e:
         print(e)
+        return 
 
     df.columns=df.columns.get_level_values(0)
 
